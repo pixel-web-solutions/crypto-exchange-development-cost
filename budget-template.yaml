@@ -1,0 +1,20 @@
+scenario: dubai-spot-exchange-year-1
+currency: USD
+fx: { AED_per_USD: 3.6725 }
+build:
+  route: white_label          # white_label | white_label_plus_modules | custom
+  quote: 5000                 # replace with your fixed-price quote
+  revenue_share_percent: 0    # confirm in the contract
+regulatory:
+  regulator: VARA
+  application_fee_aed: 100000
+  annual_supervision_fee_aed: 200000
+  legal_support: null         # quote needed
+recurring_monthly:
+  liquidity: null
+  kyc_and_screening: null
+  hosting_and_nodes: null
+  maintenance_retainer: null
+one_off:
+  security_audit: null
+notes: "null means a written quote is still missing"
